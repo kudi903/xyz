@@ -1,0 +1,3 @@
+id,status,product_name,category,copy_text,affiliate_link,hashtags,owner,scheduled_at,posted_at,tweet_id,notes
+P0001,approved,USB-C急速充電器 65W,充電器,デスクもカバンもこれ1台。65W出力のUSB-C急速充電器が本日セール中。ノートPCもスマホもこれ1本で充電できます。,https://example.com/aff/12345,#PR #ガジェット,researcher,,,,
+P0002,draft,ワイヤレスイヤホン ANCモデル,イヤホン,新型ノイズキャンセリングイヤホンが発表。前モデル比で連続再生時間が1.5倍に。,https://example.com/aff/67890,#PR #イヤホン,researcher,,,,
